@@ -1,0 +1,47 @@
+[
+  {
+    "id": "faa35f80-627e-4ff9-89a3-edfccaac1d5f",
+    "fileName": "AMMA_VAMSHI_RESUME_2027.pdf",
+    "timestamp": "2026-06-22T17:18:35.020687+00:00",
+    "score": 0.235,
+    "decision": "REJECT",
+    "summary": "Below threshold (24%) -- candidate is missing some key criteria for this role.",
+    "features": {
+      "num_skills": 13,
+      "experience_years": 0,
+      "education_level": 1,
+      "projects_count": 1,
+      "resume_length": 488
+    }
+  },
+  {
+    "id": "e2c5086b-e81e-40b5-a8f7-91ba4384eeb1",
+    "fileName": "Kuncham_Rakesh_Resume.pdf",
+    "timestamp": "2026-06-22T16:59:44.019406+00:00",
+    "score": 0.334,
+    "decision": "REJECT",
+    "summary": "Below threshold (33%) -- candidate is missing some key criteria for this role.",
+    "features": {
+      "num_skills": 21,
+      "experience_years": 0,
+      "education_level": 1,
+      "projects_count": 3,
+      "resume_length": 466
+    }
+  },
+  {
+    "id": "1c5df1e4-ce2b-4bce-93ee-b648a0116b59",
+    "fileName": "AMMA_VAMSHI_RESUME_2027.pdf",
+    "timestamp": "2026-06-22T16:54:59.691370+00:00",
+    "score": 0.235,
+    "decision": "REJECT",
+    "summary": "Below threshold (24%) -- candidate is missing some key criteria for this role.",
+    "features": {
+      "num_skills": 12,
+      "experience_years": 0,
+      "education_level": 1,
+      "projects_count": 1,
+      "resume_length": 488
+    }
+  }
+]
